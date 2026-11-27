@@ -1,1 +1,150 @@
-index.html
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI SCHOOL</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ background:#080d19;
+ color:white;
+ font-family:Arial,sans-serif;
+ padding:20px;
+}
+header{
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ margin-bottom:30px;
+}
+.logo{font-size:25px;font-weight:bold;color:#42a5ff}
+.profile{
+ background:#17243b;
+ padding:12px;
+ border-radius:50%;
+}
+h1{font-size:27px;margin-bottom:8px}
+.sub{color:#94a3b8}
+.card{
+ background:linear-gradient(135deg,#142c50,#101a30);
+ border:1px solid #263d60;
+ padding:20px;
+ border-radius:20px;
+ margin:20px 0;
+}
+.card h2{margin-top:0}
+.btn{
+ display:block;
+ width:100%;
+ background:#268cff;
+ color:white;
+ border:0;
+ padding:15px;
+ border-radius:12px;
+ font-size:16px;
+ font-weight:bold;
+ margin-top:15px;
+}
+.grid{
+ display:grid;
+ grid-template-columns:1fr 1fr;
+ gap:12px;
+}
+.subject{
+ background:#121e32;
+ border:1px solid #26364f;
+ padding:18px 12px;
+ border-radius:16px;
+}
+.subject .emoji{font-size:28px}
+.subject h3{margin-bottom:5px}
+.subject p{color:#94a3b8;font-size:13px}
+.progress{
+ background:#26364f;
+ height:9px;
+ border-radius:20px;
+ overflow:hidden;
+}
+.bar{
+ background:#2997ff;
+ width:35%;
+ height:100%;
+}
+nav{
+ position:fixed;
+ bottom:0;
+ left:0;
+ width:100%;
+ background:#101a2b;
+ display:flex;
+ justify-content:space-around;
+ padding:17px 5px;
+ border-top:1px solid #26364f;
+ color:#a9bad2;
+ font-size:12px;
+}
+nav span{text-align:center}
+main{padding-bottom:90px}
+</style>
+</head>
+<body>
+<header>
+ <div class="logo">✦ AI SCHOOL</div>
+ <div class="profile">👤</div>
+</header>
+
+<main>
+ <p class="sub">Добро пожаловать!</p>
+ <h1>Учись умнее с AI</h1>
+ <p class="sub">Твои знания — твоё будущее.</p>
+
+ <section class="card">
+  <h2>🤖 Мой AI-учитель</h2>
+  <p>Задавай вопросы и изучай новые темы вместе с ИИ.</p>
+  <button class="btn" onclick="alert('Скоро здесь появится AI-учитель!')">
+   Начать обучение
+  </button>
+ </section>
+
+ <h2>📚 Мои предметы</h2>
+ <div class="grid">
+  <div class="subject">
+   <div class="emoji">➗</div>
+   <h3>Математика</h3>
+   <p>Изучай математику</p>
+  </div>
+  <div class="subject">
+   <div class="emoji">📖</div>
+   <h3>Русский</h3>
+   <p>Улучшай язык</p>
+  </div>
+  <div class="subject">
+   <div class="emoji">🌍</div>
+   <h3>Английский</h3>
+   <p>Изучай английский</p>
+  </div>
+  <div class="subject">
+   <div class="emoji">🔬</div>
+   <h3>Наука</h3>
+   <p>Открывай новое</p>
+  </div>
+ </div>
+
+ <section class="card">
+  <h2>📊 Мой прогресс</h2>
+  <p>Общий прогресс обучения — 35%</p>
+  <div class="progress"><div class="bar"></div></div>
+ </section>
+</main>
+
+<nav>
+ <span>🏠<br>Главная</span>
+ <span>📚<br>Уроки</span>
+ <span>📝<br>Тесты</span>
+ <span>👤<br>Профиль</span>
+</nav>
+</body>
+</html>
